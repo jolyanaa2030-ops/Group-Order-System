@@ -5,6 +5,6 @@ LIMIT_CASES = [
     (2, 99, False),   
 ]
 SPECIAL_CASES = [
-    (99, "on_hold"),   # TC3
-    (100, "ready"),    # TC4
+    (99, "on_hold"),   
+    (100, "ready"),    
 ]
